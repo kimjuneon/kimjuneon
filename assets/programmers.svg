@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" role="img" aria-labelledby="title desc">
   <title id="title">Programmers</title>
-  <desc id="desc">2026년 12월 9일 기준, 해결한 문제 82개, 점수 1,417점, 순위 36,755위</desc>
+  <desc id="desc">2026년 12월 10일 기준, 해결한 문제 83개, 점수 1,418점, 순위 36,531위</desc>
   <rect x="1" y="1" width="338" height="198" rx="5" fill="#0d1117" stroke="#334155" />
   <g font-family="'Segoe UI', 'Apple SD Gothic Neo', sans-serif">
     <text x="30" y="40" fill="#2dd4bf" font-size="22">Programmers</text>
@@ -10,10 +10,10 @@
       <text x="30" y="142">순위</text>
     </g>
     <g x="310" fill="#f0f6fc" font-size="18" font-weight="600" text-anchor="end">
-      <text id="solved" x="310" y="78">82개</text>
-      <text id="score" x="310" y="110">1,417점</text>
-      <text id="rank" x="310" y="142">36,755위</text>
+      <text id="solved" x="310" y="78">83개</text>
+      <text id="score" x="310" y="110">1,418점</text>
+      <text id="rank" x="310" y="142">36,531위</text>
     </g>
-    <text id="updated" x="30" y="178" fill="#8b949e" font-size="14">2026.12.09 기준</text>
+    <text id="updated" x="30" y="178" fill="#8b949e" font-size="14">2026.12.10 기준</text>
   </g>
 </svg>
